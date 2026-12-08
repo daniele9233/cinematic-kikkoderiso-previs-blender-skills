@@ -1,0 +1,14 @@
+{
+  "preset": "mirrorless",
+  "fps": 24, "frames": 193, "style": "neutral",
+  "clearance": 0.035,
+  "limits": {"max_speed_m_s": 1.4, "max_turn_deg_per_frame": 7},
+  "beats": {"Assembled": 0, "Separate": 0.12, "Hold exploded": 0.50, "Reassemble": 0.66, "Assembled again": 1},
+  "speed_ramp": [[0,0], [0.43,0.49], [0.52,0.54], [0.60,0.58], [1,1]],
+  "camera": {
+    "lens": 37,
+    "near_clip": 0.004,
+    "orbit": {"center": [0,-0.046,0.014], "radius": 0.63, "elevation": 0.19, "start_degrees": -145},
+    "aim": [[0,[0,-0.046,0.014]], [1,[0,-0.046,0.014]]]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Kikkoderiso Previs Blender"
+  short_description: "Previs Blender per camera, meccanica e layout video"
+  default_prompt: "Usa $cinematic-kikkoderiso-previs-blender-skills per costruire un piano sequenza Blender verificato ed esportare la clip clay."
