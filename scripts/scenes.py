@@ -208,8 +208,14 @@ def villa(layout, options):
     add_box(layout, "Terrace parapet", (0, 11.32, 3.55), (9, 0.22, 0.90), MID)
     for x in (-4.4, 4.4):
         add_box(layout, f"Side terrace parapet {x}", (x, 9.18, 3.55), (0.22, 4.2, 0.90), MID)
-    add_box(layout, "Flat roof west", (-2.85, 1, 6.05), (3.85, 12.4, 0.23), LIGHT)
-    add_box(layout, "Flat roof east", (2.85, 1, 6.05), (3.85, 12.4, 0.23), LIGHT)
+    add_box(layout, "Main flat roof", (0, 1, 6.05), (9.5, 12.45, 0.23), LIGHT)
+    for x in (-3.82, 0, 3.82):
+        add_box(layout, f"Upper front pier {x}", (x, -5, 4.46), (1.34, 0.26, 2.92), LIGHT)
+    add_box(layout, "Upper front sill", (0, -5, 3.23), (9, 0.26, 0.45), LIGHT)
+    add_box(layout, "Upper front header", (0, -5, 5.73), (9, 0.28, 0.46), LIGHT)
+    add_box(layout, "Upper west wall", (-4.5, 1, 4.49), (0.26, 12, 2.94), LIGHT)
+    for y in (-3.7, 0.2, 4.1, 6.2):
+        add_box(layout, f"Upper east pier {y}", (4.5, y, 4.49), (0.26, 0.43, 2.94), LIGHT)
     for y in range(-11, -5):
         box(f"Entry paver {y}", (0, y, 0.035), (2.65, 0.91, 0.07), LIGHT)
     add_box(layout, "Low pool edge", (2.5, 15, 0.14), (8.5, 3.8, 0.28), LIGHT)
